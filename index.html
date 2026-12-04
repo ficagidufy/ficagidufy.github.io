@@ -1,0 +1,1727 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费永久无人区_无人区高清视频_免费影视资源站</title>
+<meta name="description" content="免费永久无人区是一个提供免费永久在线观看的影视资源站，汇总无人区题材影片、经典西部片与高清片源，含分类导航、热播榜单、深度解析与影迷评论，适合喜欢荒野冒险类型片的观众。">
+<meta name="keywords" content="无人区电影,西部片资源,荒野冒险片,免费影视在线,高清片源">
+<style>
+:root{
+  --bg:#0f1115;
+  --bg-soft:#151922;
+  --panel:#1a1f2b;
+  --panel-2:#212736;
+  --line:#2b3343;
+  --line-soft:#232a37;
+  --text:#e8ecf3;
+  --text-2:#aab4c5;
+  --text-3:#7d8798;
+  --brand:#e0a44a;
+  --brand-2:#f2c078;
+  --brand-deep:#b47a25;
+  --accent:#4fb3a5;
+  --danger:#d8654f;
+  --radius:12px;
+  --radius-sm:8px;
+  --shadow:0 8px 24px rgba(0,0,0,.35);
+  --header-h:64px;
+  --notice-h:36px;
+  --max-w:1320px;
+  --font:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:var(--font);
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;}
+p{margin:0 0 12px;}
+ul,ol{margin:0;padding:0;list-style:none;}
+button{font-family:inherit;cursor:pointer;}
+
+/* ===== 吸顶公告条 + 页头 ===== */
+.sticky-wrap{
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+.notice-bar{
+  background:linear-gradient(90deg,var(--brand-deep),#8a5a17 60%,#6f4610);
+  color:#1a1206;
+  font-size:13px;
+  height:var(--notice-h);
+  display:flex;
+  align-items:center;
+  overflow:hidden;
+}
+.notice-bar .inner{
+  max-width:var(--max-w);
+  margin:0 auto;
+  padding:0 20px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  width:100%;
+  white-space:nowrap;
+  overflow:hidden;
+}
+.notice-tag{
+  background:#1a1206;
+  color:var(--brand-2);
+  font-size:11px;
+  padding:2px 8px;
+  border-radius:20px;
+  font-weight:700;
+  flex:none;
+  letter-spacing:.5px;
+}
+.notice-text{
+  font-weight:600;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.notice-text b{color:#fff2dc;}
+.notice-more{
+  margin-left:auto;
+  flex:none;
+  font-weight:700;
+  border-bottom:1px solid rgba(26,18,6,.5);
+}
+
+.site-header{
+  background:rgba(15,17,21,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  height:var(--header-h);
+  display:flex;
+  align-items:center;
+}
+.header-inner{
+  max-width:var(--max-w);
+  margin:0 auto;
+  padding:0 20px;
+  width:100%;
+  display:flex;
+  align-items:center;
+  gap:26px;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex:none;
+}
+.brand-mark{
+  width:38px;height:38px;
+  flex:none;
+}
+.brand-text{
+  font-size:19px;
+  font-weight:800;
+  letter-spacing:.5px;
+  color:var(--text);
+}
+.brand-text em{
+  font-style:normal;
+  color:var(--brand);
+}
+.main-nav{
+  display:flex;
+  gap:22px;
+  font-size:14.5px;
+  color:var(--text-2);
+  flex-wrap:wrap;
+}
+.main-nav a{
+  padding:6px 0;
+  border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  color:var(--brand-2);
+  border-color:var(--brand);
+  outline:none;
+}
+.header-tools{
+  margin-left:auto;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  flex:none;
+}
+.search-box{
+  position:relative;
+  display:flex;
+  align-items:center;
+}
+.search-box input{
+  background:var(--panel);
+  border:1px solid var(--line);
+  color:var(--text);
+  border-radius:20px;
+  padding:7px 14px 7px 34px;
+  font-size:13.5px;
+  width:190px;
+  outline:none;
+  transition:border-color .2s,width .2s;
+}
+.search-box input:focus{
+  border-color:var(--brand);
+  width:230px;
+}
+.search-box svg{
+  position:absolute;
+  left:11px;
+  width:15px;height:15px;
+  stroke:var(--text-3);
+  pointer-events:none;
+}
+.btn-ghost{
+  background:transparent;
+  border:1px solid var(--line);
+  color:var(--text-2);
+  border-radius:20px;
+  padding:6px 15px;
+  font-size:13.5px;
+  transition:.2s;
+}
+.btn-ghost:hover,.btn-ghost:focus-visible{
+  border-color:var(--brand);
+  color:var(--brand-2);
+  outline:none;
+}
+.btn-solid{
+  background:var(--brand);
+  border:1px solid var(--brand);
+  color:#1a1206;
+  border-radius:20px;
+  padding:7px 16px;
+  font-size:13.5px;
+  font-weight:700;
+  transition:.2s;
+}
+.btn-solid:hover,.btn-solid:focus-visible{
+  background:var(--brand-2);
+  border-color:var(--brand-2);
+  outline:none;
+}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;
+  border-bottom:1px solid var(--line);
+  overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(224,164,74,.16),transparent 60%),
+    radial-gradient(900px 400px at 5% 110%,rgba(79,179,165,.12),transparent 60%),
+    var(--bg-soft);
+}
+.hero-inner{
+  max-width:var(--max-w);
+  margin:0 auto;
+  padding:56px 20px 48px;
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:40px;
+  align-items:center;
+}
+.hero-badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-size:12.5px;
+  color:var(--brand-2);
+  border:1px solid rgba(224,164,74,.35);
+  background:rgba(224,164,74,.09);
+  padding:5px 13px;
+  border-radius:20px;
+  margin-bottom:18px;
+  font-weight:600;
+  letter-spacing:.5px;
+}
+.hero-badge i{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--danger);
+  box-shadow:0 0 0 4px rgba(216,101,79,.2);
+  display:inline-block;
+}
+.hero h1{
+  font-size:44px;
+  letter-spacing:1px;
+  margin-bottom:16px;
+  background:linear-gradient(100deg,#fff 20%,var(--brand-2) 85%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.hero-desc{
+  font-size:16px;
+  color:var(--text-2);
+  max-width:520px;
+  margin-bottom:24px;
+}
+.hero-desc strong{color:var(--brand-2);font-weight:600;}
+.hero-actions{
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
+  margin-bottom:26px;
+}
+.hero-actions .btn-solid,.hero-actions .btn-ghost{
+  padding:10px 24px;
+  font-size:14.5px;
+  border-radius:24px;
+}
+.hero-stats{
+  display:flex;
+  gap:34px;
+  flex-wrap:wrap;
+  padding-top:22px;
+  border-top:1px solid var(--line-soft);
+}
+.hero-stats div b{
+  display:block;
+  font-size:22px;
+  color:var(--brand-2);
+  letter-spacing:.5px;
+}
+.hero-stats div span{
+  font-size:12.5px;
+  color:var(--text-3);
+}
+.hero-visual{
+  position:relative;
+  height:340px;
+}
+.hero-visual svg{
+  width:100%;
+  height:100%;
+}
+.hero-visual .frame-cap{
+  position:absolute;
+  bottom:6px;
+  right:10px;
+  font-size:11.5px;
+  color:var(--text-3);
+  letter-spacing:1px;
+}
+
+/* ===== 三栏主区 ===== */
+.layout{
+  max-width:var(--max-w);
+  margin:0 auto;
+  padding:36px 20px 56px;
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr) 250px;
+  gap:30px;
+  align-items:start;
+}
+[data-section]{scroll-margin-top:calc(var(--header-h) + var(--notice-h) + 14px);}
+
+/* 左频道栏 */
+.channel-col{
+  position:sticky;
+  top:calc(var(--header-h) + var(--notice-h) + 16px);
+}
+.col-title{
+  font-size:12px;
+  letter-spacing:2px;
+  color:var(--text-3);
+  margin-bottom:12px;
+  font-weight:700;
+}
+.channel-list{
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+  border-left:2px solid var(--line-soft);
+}
+.channel-list a{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  padding:9px 12px;
+  font-size:14px;
+  color:var(--text-2);
+  border-left:2px solid transparent;
+  margin-left:-2px;
+  transition:.18s;
+  border-radius:0 6px 6px 0;
+}
+.channel-list a span{
+  font-size:11.5px;
+  color:var(--text-3);
+}
+.channel-list a:hover,.channel-list a:focus-visible,.channel-list a.active{
+  color:var(--brand-2);
+  border-left-color:var(--brand);
+  background:rgba(224,164,74,.07);
+  outline:none;
+}
+.channel-list a.active span{color:var(--brand);}
+
+/* 中栏 */
+.main-col{min-width:0;}
+.block{
+  margin-bottom:44px;
+}
+.block-head{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:16px;
+  margin-bottom:18px;
+  padding-bottom:12px;
+  border-bottom:1px solid var(--line-soft);
+  flex-wrap:wrap;
+}
+.block-head h2{
+  font-size:21px;
+  letter-spacing:.5px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.block-head h2::before{
+  content:"";
+  width:4px;height:20px;
+  background:linear-gradient(var(--brand),var(--brand-deep));
+  border-radius:2px;
+}
+.block-head .sub{
+  font-size:12.5px;
+  color:var(--text-3);
+}
+.block-head .link-more{
+  font-size:13px;
+  color:var(--brand-2);
+  border-bottom:1px solid rgba(242,192,120,.4);
+  padding-bottom:1px;
+}
+
+/* 概览 */
+.overview{
+  background:var(--panel);
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius);
+  padding:24px 26px;
+  font-size:15px;
+  color:var(--text-2);
+}
+.overview p{margin-bottom:12px;}
+.overview p:last-child{margin-bottom:0;}
+.overview strong{color:var(--brand-2);font-weight:600;}
+.overview .hl{color:var(--text);font-weight:600;}
+
+/* 卡片网格 */
+.card-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+.card{
+  background:var(--panel);
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius);
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  transition:transform .2s,border-color .2s,box-shadow .2s;
+}
+.card:hover{
+  transform:translateY(-3px);
+  border-color:rgba(224,164,74,.45);
+  box-shadow:var(--shadow);
+}
+.card-cover{
+  position:relative;
+  aspect-ratio:4/3;
+  overflow:hidden;
+  background:var(--panel-2);
+}
+.card-cover img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .35s;
+}
+.card:hover .card-cover img{transform:scale(1.05);}
+.card-cover .badge{
+  position:absolute;
+  top:10px;left:10px;
+  background:rgba(15,17,21,.78);
+  color:var(--brand-2);
+  font-size:11.5px;
+  padding:3px 9px;
+  border-radius:20px;
+  font-weight:600;
+  backdrop-filter:blur(4px);
+}
+.card-cover .score{
+  position:absolute;
+  right:10px;bottom:10px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-deep));
+  color:#1a1206;
+  font-size:12px;
+  font-weight:800;
+  padding:3px 9px;
+  border-radius:6px;
+}
+.card-body{
+  padding:14px 15px 16px;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+.card-body h3{
+  font-size:15.5px;
+  margin-bottom:8px;
+  color:var(--text);
+}
+.card-body .tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  margin-bottom:9px;
+}
+.card-body .tags span{
+  font-size:11px;
+  color:var(--text-2);
+  background:var(--panel-2);
+  border:1px solid var(--line);
+  padding:1px 7px;
+  border-radius:4px;
+  white-space:nowrap;
+}
+.card-body .desc{
+  font-size:13px;
+  color:var(--text-3);
+  line-height:1.65;
+  margin:0 0 12px;
+  flex:1;
+}
+.card-meta{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-size:11.5px;
+  color:var(--text-3);
+  padding-top:10px;
+  border-top:1px dashed var(--line-soft);
+}
+.card-meta .hot{color:var(--brand);font-weight:600;}
+
+/* 最新更新列表 */
+.update-list{
+  background:var(--panel);
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius);
+  overflow:hidden;
+}
+.update-item{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  padding:13px 18px;
+  border-bottom:1px solid var(--line-soft);
+  transition:background .18s;
+}
+.update-item:last-child{border-bottom:none;}
+.update-item:hover{background:var(--panel-2);}
+.update-item .idx{
+  font-size:13px;
+  font-weight:800;
+  color:var(--text-3);
+  width:22px;
+  flex:none;
+  font-variant-numeric:tabular-nums;
+}
+.update-item:nth-child(-n+3) .idx{color:var(--brand);}
+.update-item .u-main{flex:1;min-width:0;}
+.update-item .u-main b{
+  font-size:14.5px;
+  font-weight:600;
+  color:var(--text);
+  display:block;
+  margin-bottom:2px;
+}
+.update-item .u-main span{
+  font-size:12.5px;
+  color:var(--text-3);
+}
+.update-item .u-time{
+  flex:none;
+  font-size:12px;
+  color:var(--text-3);
+  font-variant-numeric:tabular-nums;
+}
+
+/* 分类入口 */
+.cat-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:12px;
+}
+.cat-item{
+  background:var(--panel);
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius-sm);
+  padding:15px 14px;
+  transition:.2s;
+  display:block;
+}
+.cat-item:hover,.cat-item:focus-visible{
+  border-color:var(--brand);
+  background:var(--panel-2);
+  outline:none;
+}
+.cat-item b{
+  display:block;
+  font-size:14.5px;
+  color:var(--text);
+  margin-bottom:3px;
+}
+.cat-item span{
+  font-size:12px;
+  color:var(--text-3);
+  display:block;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+.cat-item em{
+  display:inline-block;
+  margin-top:8px;
+  font-size:11px;
+  color:var(--brand-2);
+  font-style:normal;
+  background:rgba(224,164,74,.1);
+  padding:1px 7px;
+  border-radius:4px;
+}
+
+/* 深度解析 */
+.deep{
+  background:linear-gradient(180deg,var(--panel),var(--bg-soft));
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius);
+  padding:28px 30px;
+}
+.deep h3{
+  font-size:16.5px;
+  color:var(--brand-2);
+  margin:22px 0 10px;
+  padding-left:12px;
+  border-left:3px solid var(--brand);
+}
+.deep h3:first-child{margin-top:0;}
+.deep p{
+  color:var(--text-2);
+  font-size:14.5px;
+  margin-bottom:12px;
+}
+.deep ul{
+  margin:0 0 14px 4px;
+}
+.deep ul li{
+  position:relative;
+  padding-left:20px;
+  color:var(--text-2);
+  font-size:14.5px;
+  margin-bottom:7px;
+}
+.deep ul li::before{
+  content:"";
+  position:absolute;
+  left:4px;top:10px;
+  width:6px;height:6px;
+  border-radius:2px;
+  background:var(--brand);
+  transform:rotate(45deg);
+}
+.deep .quote{
+  background:rgba(224,164,74,.07);
+  border-left:3px solid var(--brand);
+  padding:12px 16px;
+  border-radius:0 8px 8px 0;
+  color:var(--text-2);
+  font-size:14px;
+  margin:16px 0;
+}
+
+/* 体验指南 */
+.guide-steps{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+}
+.step{
+  background:var(--panel);
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius-sm);
+  padding:18px 18px 16px;
+  position:relative;
+}
+.step .num{
+  position:absolute;
+  top:14px;right:16px;
+  font-size:26px;
+  font-weight:900;
+  color:var(--line);
+  line-height:1;
+  font-style:italic;
+}
+.step b{
+  display:block;
+  font-size:14.5px;
+  margin-bottom:6px;
+  color:var(--text);
+  padding-right:30px;
+}
+.step p{
+  font-size:13px;
+  color:var(--text-3);
+  margin:0;
+  line-height:1.65;
+}
+
+/* FAQ */
+.faq{
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius);
+  overflow:hidden;
+  background:var(--panel);
+}
+.faq details{
+  border-bottom:1px solid var(--line-soft);
+}
+.faq details:last-child{border-bottom:none;}
+.faq summary{
+  list-style:none;
+  cursor:pointer;
+  padding:15px 20px;
+  font-size:14.5px;
+  font-weight:600;
+  color:var(--text);
+  display:flex;
+  align-items:center;
+  gap:12px;
+  transition:background .18s;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::before{
+  content:"Q";
+  flex:none;
+  width:22px;height:22px;
+  border-radius:6px;
+  background:rgba(224,164,74,.14);
+  color:var(--brand-2);
+  font-size:12px;
+  font-weight:800;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.faq summary::after{
+  content:"+";
+  margin-left:auto;
+  color:var(--text-3);
+  font-size:18px;
+  font-weight:400;
+  transition:transform .2s;
+}
+.faq details[open] summary::after{transform:rotate(45deg);color:var(--brand);}
+.faq summary:hover{background:var(--panel-2);}
+.faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq .a{
+  padding:0 20px 16px 54px;
+  font-size:13.5px;
+  color:var(--text-2);
+  line-height:1.75;
+}
+
+/* 评论 */
+.comment-wrap{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+}
+.comment{
+  background:var(--panel);
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius-sm);
+  padding:14px 16px;
+}
+.comment-head{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  margin-bottom:8px;
+}
+.avatar{
+  width:28px;height:28px;
+  border-radius:50%;
+  flex:none;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:12px;
+  font-weight:800;
+  color:#1a1206;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-deep));
+}
+.comment-head b{
+  font-size:13.5px;
+  color:var(--text);
+}
+.comment-head span{
+  margin-left:auto;
+  font-size:11px;
+  color:var(--text-3);
+}
+.comment p{
+  font-size:13px;
+  color:var(--text-2);
+  margin:0;
+  line-height:1.7;
+}
+.comment p em{
+  font-style:normal;
+  color:var(--brand-2);
+}
+
+/* 资讯 */
+.news-list{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px;
+}
+.news-item{
+  display:flex;
+  gap:14px;
+  background:var(--panel);
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius-sm);
+  padding:12px;
+  transition:.2s;
+}
+.news-item:hover{border-color:rgba(224,164,74,.4);}
+.news-item img{
+  width:88px;height:66px;
+  object-fit:cover;
+  border-radius:6px;
+  flex:none;
+}
+.news-item .n-body{min-width:0;}
+.news-item .n-body b{
+  font-size:13.5px;
+  color:var(--text);
+  display:block;
+  margin-bottom:4px;
+  line-height:1.45;
+}
+.news-item .n-body span{
+  font-size:11.5px;
+  color:var(--text-3);
+  display:block;
+}
+.news-item .n-body span.d{color:var(--brand);margin-bottom:3px;}
+
+/* 相关推荐标签 */
+.tag-index{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+.tag-index a{
+  font-size:13px;
+  color:var(--text-2);
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:20px;
+  padding:6px 15px;
+  transition:.18s;
+}
+.tag-index a:hover,.tag-index a:focus-visible{
+  color:var(--brand-2);
+  border-color:var(--brand);
+  background:rgba(224,164,74,.08);
+  outline:none;
+}
+.tag-index a i{
+  font-style:normal;
+  color:var(--text-3);
+  font-size:11.5px;
+  margin-left:5px;
+}
+
+/* 榜单 */
+.rank-list{
+  background:var(--panel);
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius);
+  overflow:hidden;
+}
+.rank-item{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  padding:12px 18px;
+  border-bottom:1px solid var(--line-soft);
+}
+.rank-item:last-child{border-bottom:none;}
+.rank-no{
+  width:24px;height:24px;
+  flex:none;
+  border-radius:6px;
+  background:var(--panel-2);
+  color:var(--text-3);
+  font-size:12.5px;
+  font-weight:800;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.rank-item:nth-child(1) .rank-no{background:linear-gradient(135deg,#f2c078,#b47a25);color:#1a1206;}
+.rank-item:nth-child(2) .rank-no{background:#c9d2e0;color:#1a1206;}
+.rank-item:nth-child(3) .rank-no{background:#c08a5a;color:#1a1206;}
+.rank-item .r-name{
+  flex:1;
+  min-width:0;
+  font-size:14px;
+  color:var(--text);
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.rank-item .r-type{
+  flex:none;
+  font-size:11.5px;
+  color:var(--text-3);
+}
+.rank-bar{
+  flex:none;
+  width:90px;
+  height:5px;
+  border-radius:3px;
+  background:var(--line-soft);
+  overflow:hidden;
+}
+.rank-bar i{
+  display:block;
+  height:100%;
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand-2));
+  border-radius:3px;
+}
+
+/* 右辅助栏 */
+.aside-col{
+  display:flex;
+  flex-direction:column;
+  gap:22px;
+  position:sticky;
+  top:calc(var(--header-h) + var(--notice-h) + 16px);
+}
+.aside-panel{
+  background:var(--panel);
+  border:1px solid var(--line-soft);
+  border-radius:var(--radius);
+  padding:16px 17px;
+}
+.aside-panel h3{
+  font-size:14px;
+  color:var(--text);
+  margin-bottom:13px;
+  padding-bottom:10px;
+  border-bottom:1px solid var(--line-soft);
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.aside-panel h3::before{
+  content:"";
+  width:3px;height:14px;
+  background:var(--brand);
+  border-radius:2px;
+}
+.hot-list{display:flex;flex-direction:column;gap:11px;}
+.hot-list a{
+  display:flex;
+  gap:9px;
+  font-size:13px;
+  color:var(--text-2);
+  line-height:1.5;
+  transition:color .18s;
+}
+.hot-list a:hover,.hot-list a:focus-visible{color:var(--brand-2);outline:none;}
+.hot-list a b{
+  flex:none;
+  width:17px;
+  color:var(--text-3);
+  font-weight:700;
+  font-size:12px;
+  font-variant-numeric:tabular-nums;
+}
+.hot-list a:nth-child(-n+3) b{color:var(--brand);}
+.hot-list a span{
+  overflow:hidden;
+  text-overflow:ellipsis;
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+}
+.timeline-list{position:relative;padding-left:14px;}
+.timeline-list::before{
+  content:"";
+  position:absolute;
+  left:3px;top:4px;bottom:4px;
+  width:1px;
+  background:var(--line);
+}
+.timeline-list li{
+  position:relative;
+  padding-bottom:14px;
+  font-size:12.5px;
+  color:var(--text-2);
+}
+.timeline-list li:last-child{padding-bottom:0;}
+.timeline-list li::before{
+  content:"";
+  position:absolute;
+  left:-14px;top:6px;
+  width:7px;height:7px;
+  border-radius:50%;
+  background:var(--brand);
+  box-shadow:0 0 0 3px rgba(224,164,74,.15);
+}
+.timeline-list li b{display:block;color:var(--text);font-size:13px;margin-bottom:1px;}
+.timeline-list li span{color:var(--text-3);font-size:11.5px;}
+.aside-note{
+  font-size:12px;
+  color:var(--text-3);
+  line-height:1.7;
+  background:rgba(79,179,165,.07);
+  border:1px solid rgba(79,179,165,.2);
+  border-radius:var(--radius-sm);
+  padding:12px 14px;
+}
+.aside-note b{color:var(--accent);}
+
+/* 搜索无结果 */
+.search-feedback{
+  display:none;
+  background:var(--panel);
+  border:1px dashed var(--line);
+  border-radius:var(--radius-sm);
+  padding:18px;
+  text-align:center;
+  color:var(--text-3);
+  font-size:13.5px;
+  margin-bottom:18px;
+}
+.search-feedback.show{display:block;}
+
+/* 页脚 */
+.site-footer{
+  background:var(--bg-soft);
+  border-top:1px solid var(--line);
+  padding:44px 0 26px;
+}
+.footer-inner{
+  max-width:var(--max-w);
+  margin:0 auto;
+  padding:0 20px;
+}
+.footer-top{
+  display:grid;
+  grid-template-columns:1.4fr repeat(3,1fr);
+  gap:32px;
+  padding-bottom:30px;
+  border-bottom:1px solid var(--line-soft);
+}
+.footer-brand .brand{margin-bottom:12px;}
+.footer-brand p{
+  font-size:13px;
+  color:var(--text-3);
+  line-height:1.75;
+  max-width:290px;
+}
+.footer-col h4{
+  font-size:13.5px;
+  color:var(--text);
+  margin-bottom:12px;
+}
+.footer-col ul{display:flex;flex-direction:column;gap:8px;}
+.footer-col ul a{
+  font-size:12.5px;
+  color:var(--text-3);
+  transition:color .18s;
+}
+.footer-col ul a:hover,.footer-col ul a:focus-visible{color:var(--brand-2);outline:none;}
+.footer-bottom{
+  padding-top:20px;
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+  font-size:12px;
+  color:var(--text-3);
+  line-height:1.7;
+}
+.footer-bottom .fb-links{display:flex;gap:16px;flex-wrap:wrap;}
+.footer-bottom .fb-links a:hover{color:var(--brand-2);}
+
+/* ===== 响应式 ===== */
+@media (max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr) 230px;gap:22px;}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:26px;padding:42px 20px 38px;}
+  .hero-visual{height:260px;order:-1;}
+  .hero h1{font-size:36px;}
+  .layout{grid-template-columns:minmax(0,1fr) 250px;}
+  .channel-col{display:none;}
+  .main-nav{display:none;}
+  .footer-top{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:820px){
+  .layout{grid-template-columns:1fr;padding-top:24px;}
+  .aside-col{position:static;flex-direction:row;flex-wrap:wrap;}
+  .aside-panel{flex:1 1 260px;}
+  .search-box input{width:150px;}
+  .search-box input:focus{width:170px;}
+}
+@media (max-width:740px){
+  .header-inner{gap:14px;}
+  .brand-text{font-size:16.5px;}
+  .header-tools .btn-ghost{display:none;}
+  .search-box input{width:120px;font-size:12.5px;padding-left:30px;}
+  .search-box input:focus{width:140px;}
+  .hero h1{font-size:30px;letter-spacing:.5px;}
+  .hero-desc{font-size:14.5px;}
+  .hero-stats{gap:22px;}
+  .hero-stats div b{font-size:19px;}
+  .card-grid{grid-template-columns:1fr;}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .guide-steps{grid-template-columns:1fr;}
+  .comment-wrap{grid-template-columns:1fr;}
+  .news-list{grid-template-columns:1fr;}
+  .block-head h2{font-size:18px;}
+  .deep{padding:22px 18px;}
+  .overview{padding:18px 18px;}
+  .footer-top{grid-template-columns:1fr;gap:24px;}
+  .aside-col{flex-direction:column;}
+  .main-nav{display:none;}
+}
+@media (max-width:400px){
+  .search-box{display:none;}
+  .hero h1{font-size:26px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <!-- 吸顶公告条 -->
+  <div class="notice-bar" role="region" aria-label="站点公告">
+    <div class="inner">
+      <span class="notice-tag">更新</span>
+      <span class="notice-text">本周新增 <b>26 部</b> 无人区与荒野题材片源 · 《荒原公路》4K 修复版上线 · 西部片合集第 3 季已开放</span>
+      <a class="notice-more" href="#updates">查看全部</a>
+    </div>
+  </div>
+
+  <!-- 吸顶页头 -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="免费永久无人区首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="10" fill="#1a1f2b" stroke="#e0a44a" stroke-width="1.5"/>
+          <path d="M8 30 L17 15 L23 24 L28 17 L33 30 Z" fill="#e0a44a" opacity="0.9"/>
+          <circle cx="28.5" cy="11.5" r="3" fill="#f2c078"/>
+          <path d="M6 33 H34" stroke="#4fb3a5" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">免费永久<em>无人区</em></span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#overview">领域概览</a>
+        <a href="#picks">精选片单</a>
+        <a href="#updates">最新更新</a>
+        <a href="#categories">题材分类</a>
+        <a href="#deep">深度解析</a>
+        <a href="#faq">常见问答</a>
+      </nav>
+      <div class="header-tools">
+        <form class="search-box" role="search" onsubmit="return false;">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="search" id="siteSearch" placeholder="搜索片名 / 类型" aria-label="站内片源搜索">
+        </form>
+        <a class="btn-solid" href="#picks">立即观看</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <span class="hero-badge"><i></i>免费 · 永久 · 无广告弹窗</span>
+      <h1>免费永久无人区</h1>
+      <p class="hero-desc">聚合<strong>无人区题材电影、经典西部片与荒野冒险剧集</strong>的免费永久片库。从《荒原公路》到《无人之境》，按题材、年代与画质分类，打开即看，无需注册。</p>
+      <div class="hero-actions">
+        <a class="btn-solid" href="#picks">进入精选片单</a>
+        <a class="btn-ghost" href="#categories">按题材筛片</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1,860+</b><span>在库片源</span></div>
+        <div><b>26</b><span>本周新增</span></div>
+        <div><b>4K / 1080P</b><span>可选画质</span></div>
+        <div><b>永久免费</b><span>无需会员</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg viewBox="0 0 560 340" role="img" aria-label="无人区荒漠公路与落日视觉构图">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1a1f2b"/>
+            <stop offset="55%" stop-color="#3a3020"/>
+            <stop offset="100%" stop-color="#6b4a1e"/>
+          </linearGradient>
+          <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#f2c078"/>
+            <stop offset="100%" stop-color="#b47a25"/>
+          </linearGradient>
+          <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#2a2418"/>
+            <stop offset="100%" stop-color="#12100c"/>
+          </linearGradient>
+        </defs>
+        <rect width="560" height="340" fill="url(#sky)"/>
+        <circle cx="400" cy="150" r="58" fill="url(#sun)" opacity="0.92"/>
+        <circle cx="400" cy="150" r="86" fill="none" stroke="#e0a44a" stroke-opacity="0.18" stroke-width="1.5"/>
+        <path d="M0 218 L90 168 L150 200 L230 150 L310 205 L390 175 L470 210 L560 170 L560 240 L0 240 Z" fill="#241d12" opacity="0.95"/>
+        <path d="M0 250 L120 215 L210 245 L300 220 L420 250 L560 225 L560 340 L0 340 Z" fill="url(#ground)"/>
+        <path d="M250 340 L300 240 L322 240 L360 340 Z" fill="#3d3527"/>
+        <path d="M300 340 L308 240 L314 240 L318 340 Z" fill="#e0a44a" opacity="0.5"/>
+        <g stroke="#e0a44a" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round">
+          <path d="M60 300 H110"/><path d="M60 310 H88"/>
+          <path d="M460 296 H520"/><path d="M482 306 H520"/>
+        </g>
+        <g fill="#4fb3a5" opacity="0.6">
+          <rect x="150" y="262" width="3" height="18"/>
+          <rect x="158" y="268" width="3" height="12"/>
+          <rect x="440" y="258" width="3" height="22"/>
+        </g>
+        <text x="28" y="40" fill="#f2c078" font-size="12" font-family="sans-serif" letter-spacing="3" opacity="0.7">NO MAN'S LAND · CINEMA</text>
+      </svg>
+      <span class="frame-cap">荒漠公路 · 片库视觉</span>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏主区 -->
+<div class="layout">
+
+  <!-- 左频道栏 -->
+  <aside class="channel-col" aria-label="频道索引">
+    <div class="col-title">频道索引</div>
+    <nav class="channel-list">
+      <a href="#overview" class="active">领域概览<span>01</span></a>
+      <a href="#picks">精选片单<span>02</span></a>
+      <a href="#updates">最新更新<span>03</span></a>
+      <a href="#categories">题材分类<span>04</span></a>
+      <a href="#deep">深度解析<span>05</span></a>
+      <a href="#guide">观影指南<span>06</span></a>
+      <a href="#faq">常见问答<span>07</span></a>
+      <a href="#comments">影迷评论<span>08</span></a>
+      <a href="#news">相关资讯<span>09</span></a>
+      <a href="#related">延伸推荐<span>10</span></a>
+      <a href="#ranking">热门榜单<span>11</span></a>
+    </nav>
+  </aside>
+
+  <!-- 中栏主内容 -->
+  <main class="main-col">
+
+    <div class="search-feedback" id="searchFeedback">没有匹配到「<b id="searchTerm"></b>」相关的片源，试试搜索“西部”“荒漠”“公路”等题材词。</div>
+
+    <!-- 1. 主题领域概览 -->
+    <section class="block" id="overview">
+      <div class="block-head">
+        <h2>无人区题材影视概览</h2>
+        <span class="sub">这个类型都包含什么</span>
+      </div>
+      <div class="overview">
+        <p>“无人区”在影视语境里并非单一类型，而是<strong>一组以极端荒芜环境为舞台的作品集合</strong>。它至少包含四个方向：以西部拓荒为背景的经典西部片、以荒漠公路为线索的公路冒险片、以无人居住地带为悬念舞台的生存惊悚片，以及以极地、戈壁、盐湖为取景地的纪实影像。观众搜索这个词时，通常想找的是<strong>能直接点开观看的完整片源</strong>，而不是概念解释。</p>
+        <p>目前值得关注的几个具体方向：<span class="hl">4K 修复的经典西部片</span>正在陆续上线，《荒原公路》《无人之境》《盐湖来信》构成近年荒漠公路题材的三条主线；<span class="hl">生存惊悚分支</span>则以《荒原公路》续作和《断水》为代表，节奏更紧；<span class="hl">纪实影像</span>方面，戈壁与极地拍摄的短片合集更新稳定，适合不想看剧情片的观众。</p>
+        <p>片库按题材、年代、画质三层组织，所有条目均标注清晰的类型标签与看点摘要，避免点进去才发现不对口。对于第一次接触这个类型的观众，建议从时长 90 分钟以内的公路片入手，再逐步延伸到西部经典与生存分支。</p>
+      </div>
+    </section>
+
+    <!-- 2. 精选内容推荐 -->
+    <section class="block" id="picks">
+      <div class="block-head">
+        <h2>精选片单推荐</h2>
+        <a class="link-more" href="#ranking">查看热度榜</a>
+      </div>
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/huangyuan-gonglu11/400/300" alt="荒原公路电影荒漠取景封面" width="400" height="300" loading="lazy">
+            <span class="badge">公路冒险</span>
+            <span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>荒原公路</h3>
+            <div class="tags"><span>荒漠</span><span>复仇</span><span>4K修复</span></div>
+            <p class="desc">一条贯穿戈壁的旧公路，两名陌生司机因一次抛锚被迫同行。全片八成镜头在真实盐碱地拍摄，风声与轮胎声构成主要音效，适合喜欢慢节奏公路叙事的观众。</p>
+            <div class="card-meta"><span class="hot">热度 98.6</span><span>128 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/wuren-zhijing07/400/300" alt="无人之境剧集荒野远景封面" width="400" height="300" loading="lazy">
+            <span class="badge">生存惊悚</span>
+            <span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>无人之境</h3>
+            <div class="tags"><span>断水</span><span>追逃</span><span>1080P</span></div>
+            <p class="desc">科考队误入无信号区后与外界失联，剧情用七天时间线推进。看点在于对缺水、缺电、缺方向感的具体刻画，而非单纯惊吓，适合偏好硬核生存设定的观众。</p>
+            <div class="card-meta"><span class="hot">热度 95.2</span><span>全 8 集</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/yanhu-laixin14/400/300" alt="盐湖来信电影盐湖镜面封面" width="400" height="300" loading="lazy">
+            <span class="badge">文艺公路</span>
+            <span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>盐湖来信</h3>
+            <div class="tags"><span>盐湖</span><span>书信</span><span>长镜头</span></div>
+            <p class="desc">以寄往无人邮局的信件串联三段旅程，画面大量使用盐湖镜面倒影。叙事克制，台词密度低，适合在安静时段单独观看，不建议倍速。</p>
+            <div class="card-meta"><span class="hot">热度 92.4</span><span>106 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/duanshui22/400/300" alt="断水电影沙漠徒步封面" width="400" height="300" loading="lazy">
+            <span class="badge">生存惊悚</span>
+            <span class="score">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>断水</h3>
+            <div class="tags"><span>沙漠</span><span>极限</span><span>单线叙事</span></div>
+            <p class="desc">全片只有一名主要角色，靠地形变化与昼夜交替推动节奏。对白极少，适合想尝试新形态生存片的观众，第一次看建议留意沙丘方向变化这条隐藏线索。</p>
+            <div class="card-meta"><span class="hot">热度 90.8</span><span>94 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/xibu-wangshi31/400/300" alt="西部往事经典修复版海报封面" width="400" height="300" loading="lazy">
+            <span class="badge">经典西部</span>
+            <span class="score">9.3</span>
+          </div>
+          <div class="card-body">
+            <h3>西部往事·修复版</h3>
+            <div class="tags"><span>拓荒</span><span>铁路</span><span>4K</span></div>
+            <p class="desc">以铁路修进荒漠为背景的经典西部片，本次上线为 4K 扫描修复版本。宽银幕构图与口琴配乐是核心看点，适合想系统了解西部片语言的观众作为入门。</p>
+            <div class="card-meta"><span class="hot">热度 96.7</span><span>165 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/gebi-jishi45/400/300" alt="戈壁纪实短片合集航拍封面" width="400" height="300" loading="lazy">
+            <span class="badge">纪实影像</span>
+            <span class="score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>戈壁纪实短片合集</h3>
+            <div class="tags"><span>航拍</span><span>无人区</span><span>短片集</span></div>
+            <p class="desc">十二支短片记录戈壁沿线的气象站、盐场与废弃道班。没有剧情冲突，胜在取景真实、信息密度高，适合作为背景播放或了解无人区实际样貌的入门素材。</p>
+            <div class="card-meta"><span class="hot">热度 88.1</span><span>共 12 支</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3. 最新更新 -->
+    <section class="block" id="updates">
+      <div class="block-head">
+        <h2>最新更新与上线动态</h2>
+        <span class="sub">近 7 天</span>
+      </div>
+      <div class="update-list">
+        <div class="update-item"><span class="idx">01</span><div class="u-main"><b>《荒原公路》4K 修复版上线</b><span>画质升级至 2160P，新增导演讲评音轨</span></div><span class="u-time">今天</span></div>
+        <div class="update-item"><span class="idx">02</span><div class="u-main"><b>《无人之境》第 8 集更新</b><span>第一季完结，结局线收束至科考队撤离</span></div><span class="u-time">今天</span></div>
+        <div class="update-item"><span class="idx">03</span><div class="u-main"><b>西部片合集第 3 季开放</b><span>新增 14 部经典西部片，含中文字幕</span></div><span class="u-time">昨天</span></div>
+        <div class="update-item"><span class="idx">04</span><div class="u-main"><b>《盐湖来信》加入导演解说版</b><span>补充盐湖取景与长镜头调度说明</span></div><span class="u-time">昨天</span></div>
+        <div class="update-item"><span class="idx">05</span><div class="u-main"><b>《断水》上线 1080P 版本</b><span>同步修复部分夜戏过暗问题</span></div><span class="u-time">2 天前</span></div>
+        <div class="update-item"><span class="idx">06</span><div class="u-main"><b>戈壁纪实短片合集新增 3 支</b><span>主题分别为盐场日出、废弃道班、气象站夜班</span></div><span class="u-time">3 天前</span></div>
+        <div class="update-item"><span class="idx">07</span><div class="u-main"><b>《公路尽头》预告片上线</b><span>预计下月开放正片，暂为预告与花絮</span></div><span class="u-time">4 天前</span></div>
+        <div class="update-item"><span class="idx">08</span><div class="u-main"><b>荒漠题材片单重新排序</b><span>按热度与上线时间双维度调整展示顺序</span></div><span class="u-time">5 天前</span></div>
+        <div class="update-item"><span class="idx">09</span><div class="u-main"><b>《无人区手记》纪录片上架</b><span>记录三支科考队穿越无人地带的完整过程</span></div><span class="u-time">6 天前</span></div>
+        <div class="update-item"><span class="idx">10</span><div class="u-main"><b>极地影像专区开放</b><span>首批 6 部极地纪实与剧情片同步上线</span></div><span class="u-time">7 天前</span></div>
+      </div>
+    </section>
+
+    <!-- 4. 分类入口 -->
+    <section class="block" id="categories">
+      <div class="block-head">
+        <h2>题材分类入口</h2>
+        <span class="sub">按类型快速定位</span>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-item" href="#picks"><b>西部片</b><span>拓荒、铁路、枪战与边境小镇</span><em>214 部</em></a>
+        <a class="cat-item" href="#picks"><b>公路冒险</b><span>长途驾驶、抛锚与陌生同行者</span><em>168 部</em></a>
+        <a class="cat-item" href="#picks"><b>生存惊悚</b><span>断水、失联与极限环境脱困</span><em>132 部</em></a>
+        <a class="cat-item" href="#picks"><b>荒漠纪实</b><span>戈壁、盐湖与无人区实拍记录</span><em>96 部</em></a>
+        <a class="cat-item" href="#picks"><b>极地影像</b><span>冰川、冻土与高纬度拍摄</span><em>74 部</em></a>
+        <a class="cat-item" href="#picks"><b>废土设定</b><span>灾后荒原与资源争夺叙事</span><em>88 部</em></a>
+        <a class="cat-item" href="#picks"><b>公路文艺</b><span>低台词、长镜头与旅途独白</span><em>63 部</em></a>
+        <a class="cat-item" href="#picks"><b>无人区短片</b><span>20 分钟以内的实验与纪录短片</span><em>121 部</em></a>
+      </div>
+    </section>
+
+    <!-- 5. 深度解析 -->
+    <section class="block" id="deep">
+      <div class="block-head">
+        <h2>无人区题材深度解析</h2>
+        <span class="sub">类型差异与观看判断</span>
+      </div>
+      <div class="deep">
+        <h3>西部片与荒漠公路片的差别在哪</h3>
+        <p>两者都以荒芜环境为舞台，但叙事驱动完全不同。西部片的核心是<strong>秩序与暴力的边界</strong>：铁路、牧场、小镇法庭构成文明前哨，枪战与决斗是解决冲突的最终手段。荒漠公路片的核心则是<strong>移动中的关系变化</strong>：车是唯一封闭空间，抛锚、搭车、加油站点构成叙事节点，冲突往往来自同行者之间的信任问题。</p>
+        <p>判断一部作品属于哪一类，看两个信号就够了：是否有明确的“小镇权力结构”，是则为西部片；是否以“抵达某个目的地”为主要悬念，是则为公路片。像《荒原公路》虽然取景戈壁，但主线是两名司机的关系推进，属于公路片；《西部往事·修复版》围绕铁路修进荒漠展开，则是不折不扣的西部片。</p>
+
+        <h3>生存惊悚分支的三个评判维度</h3>
+        <p>这个分支近年数量增长最快，但质量差异明显。可以用三个维度快速判断是否值得投入时间：</p>
+        <ul>
+          <li><strong>环境逻辑是否自洽</strong>：缺水、失温、迷路是否按真实生理节奏推进，还是靠巧合推动剧情。</li>
+          <li><strong>信息释放节奏</strong>：好的生存片会逐步给观众地图、水源、天气等线索，而不是全程黑箱。</li>
+          <li><strong>结局是否兑现设定</strong>：前期建立的规则在结尾是否被遵守，这直接决定观感是否被破坏。</li>
+        </ul>
+        <p>《断水》在第一条上做得扎实，全片按脱水时间线推进；《无人之境》则在第二条上更突出，每集释放一条新的环境信息。</p>
+
+        <h3>画质版本怎么选</h3>
+        <p>无人区题材大量依赖广角远景与自然光，画质版本对观感影响比一般类型更大。4K 修复版本主要改善远景层次与暗部细节，适合在大屏或投影上观看；1080P 版本在移动设备上差异不明显，加载更快；部分老片仅有标清源，建议优先选择带修复说明的条目。</p>
+
+        <div class="quote">一句话判断：想看人物关系选公路片，想看规则与暴力选西部片，想看极限环境选生存惊悚，想了解真实地貌选纪实影像。</div>
+      </div>
+    </section>
+
+    <!-- 6. 体验指南 -->
+    <section class="block" id="guide">
+      <div class="block-head">
+        <h2>观影路径与选择指南</h2>
+        <span class="sub">第一次看从哪入手</span>
+      </div>
+      <div class="guide-steps">
+        <div class="step"><span class="num">01</span><b>先看 90 分钟以内的公路片</b><p>时长较短、信息密度适中，能快速建立对这个类型的节奏感。《断水》94 分钟、《盐湖来信》106 分钟，都是合适的起点。</p></div>
+        <div class="step"><span class="num">02</span><b>再进入经典西部片</b><p>西部片叙事更慢，建议在看过两到三部公路片后再进入。《西部往事·修复版》建议一次看完，不要分段。</p></div>
+        <div class="step"><span class="num">03</span><b>用纪实影像做调剂</b><p>剧情片看累了可以切到戈壁纪实短片合集，单支 15 到 25 分钟，适合碎片时间，也能补充对真实地貌的认知。</p></div>
+        <div class="step"><span class="num">04</span><b>最后尝试生存惊悚</b><p>这个分支情绪强度最高，建议放在观影序列后段。判断标准是环境逻辑是否自洽，逻辑松散的条目可以直接跳过。</p></div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="block" id="faq">
+      <div class="block-head">
+        <h2>常见问答</h2>
+        <span class="sub">关于片源与类型</span>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>无人区题材一般多久更新一次片源？</summary>
+          <div class="a">常规更新节奏是每周一次，集中在周四或周五；经典西部片修复版与纪实短片合集的更新周期略长，通常每月一到两次。重大档期前后会有额外补充。</div>
+        </details>
+        <details>
+          <summary>西部片和荒漠公路片有什么区别？</summary>
+          <div class="a">西部片围绕小镇权力结构与拓荒秩序展开，冲突以枪战和决斗收束；荒漠公路片以移动和同行关系为核心，悬念来自能否抵达目的地。看是否有明确的小镇权力结构即可区分。</div>
+        </details>
+        <details>
+          <summary>第一次接触这个类型，从哪部开始看比较好？</summary>
+          <div class="a">建议从时长 90 分钟以内的公路片入手，例如《断水》或《盐湖来信》，先熟悉荒漠环境的叙事节奏，再进入《西部往事·修复版》这类经典西部片。</div>
+        </details>
+        <details>
+          <summary>生存惊悚类的评判标准通常是什么？</summary>
+          <div class="a">主要看三点：环境逻辑是否按真实生理节奏推进、信息释放是否循序渐进、结局是否兑现前期设定的规则。三点都成立的条目通常观感稳定。</div>
+        </details>
+        <details>
+          <summary>4K 修复版和 1080P 版本差别大吗？</summary>
+          <div class="a">在无人区题材里差别比较明显。广角远景与自然光场景对暗部层次要求高，4K 修复版在大屏上优势突出；移动设备小屏观看时 1080P 已足够，加载也更快。</div>
+        </details>
+        <details>
+          <summary>纪实影像和剧情片可以混着看吗？</summary>
+          <div class="a">可以，而且推荐混看。纪实影像能补充对戈壁、盐湖、极地真实地貌的认知，反过来会提升剧情片里环境细节的可信度。建议一次剧情片搭配一到两支短片。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8. 用户评论 -->
+    <section class="block" id="comments">
+      <div class="block-head">
+        <h2>影迷评论</h2>
+        <span class="sub">共 16 条</span>
+      </div>
+      <div class="comment-wrap">
+        <div class="comment"><div class="comment-head"><span class="avatar">沙</span><b>沙丘边看片</b><span>2 小时前</span></div><p>《荒原公路》4K 版确实值，盐碱地那几场远景层次出来了，之前 1080P 看着一片灰。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">戈</span><b>戈壁老陈</b><span>4 小时前</span></div><p>《无人之境》第八集收得还行，就是撤离那段节奏有点赶，前面铺垫了七集的路线图最后没完全用上。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">路</span><b>路过的司机</b><span>6 小时前</span></div><p>公路片爱好者报到，《盐湖来信》的镜面倒影镜头是真的好看，台词少反而更适合晚上看。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">断</span><b>断水三次</b><span>8 小时前</span></div><p>《断水》夜戏之前太暗了，这次修复后能看清人物动作，观感提升不少。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">西</span><b>西部片收藏家</b><span>10 小时前</span></div><p>西部片合集第三季里有几部之前一直找不到中文字幕，这次补上了，算是意外收获。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">纪</span><b>纪实偏好者</b><span>12 小时前</span></div><p>戈壁短片合集新加的气象站夜班那支不错，拍得克制，没有硬加旁白煽情。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">极</span><b>极地小张</b><span>14 小时前</span></div><p>极地专区首批六部看完了，剧情片部分一般，纪实那两部更值得看。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">慢</span><b>慢速播放</b><span>16 小时前</span></div><p>《西部往事·修复版》建议一次看完，分段看会丢口琴配乐那条线的节奏。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">废</span><b>废土观察员</b><span>18 小时前</span></div><p>废土设定那批里同质化有点严重，资源争夺的设定翻来覆去就那几种，希望多筛一筛。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">盐</span><b>盐湖摄影</b><span>20 小时前</span></div><p>冲着盐湖取景来的，导演解说版补充的调度说明挺有用，长镜头怎么走位讲得清楚。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">公</span><b>公路尽头</b><span>22 小时前</span></div><p>《公路尽头》预告看着不错，就是正片还要等下个月，先蹲着。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">手</span><b>无人区手记读者</b><span>1 天前</span></div><p>《无人区手记》纪录片信息量比预期大，三支科考队的路线对比很具体，不是走马观花那种。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">夜</span><b>夜班看片</b><span>1 天前</span></div><p>荒漠题材的片源分类做得比之前清楚，按类型找比按年份翻省事。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">风</span><b>风声与轮胎</b><span>1 天前</span></div><p>《荒原公路》的音效确实是亮点，戴耳机看和用外放完全是两个体验。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">短</span><b>短片收集癖</b><span>2 天前</span></div><p>20 分钟以内的短片那栏更新挺稳，碎片时间看正合适，希望继续保持这个节奏。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">中</span><b>中性观众</b><span>2 天前</span></div><p>整体片源可以，就是部分老西部片只有标清源，看着有点糊，能修复的话会更好。</p></div>
+      </div>
+    </section>
+
+    <!-- 9. 相关资讯 -->
+    <section class="block" id="news">
+      <div class="block-head">
+        <h2>相关资讯</h2>
+        <span class="sub">类型动态与上线消息</span>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-xibu04/600/400" alt="西部片合集第三季上线资讯配图" width="600" height="400" loading="lazy">
+          <div class="n-body"><span class="d">2026-11-27</span><b>西部片合集第三季上线，新增 14 部经典作品</b><span>涵盖铁路拓荒与边境小镇两类主线，均配中文字幕。</span></div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-huangyuan09/600/400" alt="荒原公路修复版上线资讯配图" width="600" height="400" loading="lazy">
+          <div class="n-body"><span class="d">2026-11-26</span><b>《荒原公路》4K 修复版上线，新增导演讲评</b><span>远景层次与暗部细节改善明显，音轨同步升级。</span></div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-wuren15/600/400" alt="无人之境完结资讯配图" width="600" height="400" loading="lazy">
+          <div class="n-body"><span class="d">2026-11-25</span><b>《无人之境》第一季完结，结局线收束</b><span>八集时间线完整闭合，第二季暂无明确消息。</span></div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-jidi21/600/400" alt="极地影像专区开放资讯配图" width="600" height="400" loading="lazy">
+          <div class="n-body"><span class="d">2026-11-22</span><b>极地影像专区开放，首批 6 部作品上架</b><span>包含两部纪实与四部剧情片，取景覆盖冰川与冻土。</span></div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-shuipin28/600/400" alt="荒漠题材片单排序调整资讯配图" width="600" height="400" loading="lazy">
+          <div class="n-body"><span class="d">2026-11-20</span><b>荒漠题材片单排序调整，改为热度与时间双维度</b><span>新上线条目曝光更均衡，老片按热度保留位置。</span></div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-duanpian33/600/400" alt="戈壁纪实短片新增资讯配图" width="600" height="400" loading="lazy">
+          <div class="n-body"><span class="d">2026-11-18</span><b>戈壁纪实短片合集新增三支，聚焦盐场与道班</b><span>单支时长 15 到 25 分钟，适合碎片时间观看。</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10. 相关推荐 -->
+    <section class="block" id="related">
+      <div class="block-head">
+        <h2>延伸方向推荐</h2>
+        <span class="sub">从当前类型往外看</span>
+      </div>
+      <div class="tag-index">
+        <a href="#picks">盐湖取景影片<i>23 部</i></a>
+        <a href="#picks">铁路拓荒题材<i>31 部</i></a>
+        <a href="#picks">沙漠徒步生存<i>18 部</i></a>
+        <a href="#picks">废弃道班纪实<i>9 支</i></a>
+        <a href="#picks">低台词公路文艺<i>27 部</i></a>
+        <a href="#picks">极地科考纪录片<i>14 部</i></a>
+        <a href="#picks">废土资源争夺<i>22 部</i></a>
+        <a href="#picks">20 分钟以内短片<i>121 部</i></a>
+      </div>
+    </section>
+
+    <!-- 11. 热门榜单 -->
+    <section class="block" id="ranking">
+      <div class="block-head">
+        <h2>本周热门榜单</h2>
+        <span class="sub">按播放与收藏综合</span>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item"><span class="rank-no">1</span><span class="r-name">荒原公路（4K 修复版）</span><span class="r-type">公路冒险</span><span class="rank-bar"><i style="width:96%"></i></span></div>
+        <div class="rank-item"><span class="rank-no">2</span><span class="r-name">西部往事·修复版</span><span class="r-type">经典西部</span><span class="rank-bar"><i style="width:91%"></i></span></div>
+        <div class="rank-item"><span class="rank-no">3</span><span class="r-name">无人之境 第一季</span><span class="r-type">生存惊悚</span><span class="rank-bar"><i style="width:88%"></i></span></div>
+        <div class="rank-item"><span class="rank-no">4</span><span class="r-name">盐湖来信</span><span class="r-type">公路文艺</span><span class="rank-bar"><i style="width:82%"></i></span></div>
+        <div class="rank-item"><span class="rank-no">5</span><span class="r-name">断水</span><span class="r-type">生存惊悚</span><span class="rank-bar"><i style="width:78%"></i></span></div>
+        <div class="rank-item"><span class="rank-no">6</span><span class="r-name">戈壁纪实短片合集</span><span class="r-type">荒漠纪实</span><span class="rank-bar"><i style="width:71%"></i></span></div>
+        <div class="rank-item"><span class="rank-no">7</span><span class="r-name">无人区手记</span><span class="r-type">纪录片</span><span class="rank-bar"><i style="width:65%"></i></span></div>
+        <div class="rank-item"><span class="rank-no">8</span><span class="r-name">公路尽头（预告）</span><span class="r-type">公路冒险</span><span class="rank-bar"><i style="width:59%"></i></span></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="aside-col" aria-label="辅助信息">
+    <div class="aside-panel">
+      <h3>热播条目</h3>
+      <div class="hot-list">
+        <a href="#picks"><b>1</b><span>荒原公路·4K 修复版</span></a>
+        <a href="#picks"><b>2</b><span>西部往事·修复版</span></a>
+        <a href="#picks"><b>3</b><span>无人之境 第 8 集</span></a>
+        <a href="#picks"><b>4</b><span>盐湖来信 导演解说版</span></a>
+        <a href="#picks"><b>5</b><span>断水 1080P</span></a>
+        <a href="#picks"><b>6</b><span>气象站夜班（短片）</span></a>
+      </div>
+    </div>
+    <div class="aside-panel">
+      <h3>片库时间线</h3>
+      <ul class="timeline-list">
+        <li><b>11 月 29 日</b><span>《荒原公路》4K 上线</span></li>
+        <li><b>11 月 27 日</b><span>西部片合集第三季</span></li>
+        <li><b>11 月 25 日</b><span>《无人之境》完结</span></li>
+        <li><b>11 月 22 日</b><span>极地影像专区开放</span></li>
+        <li><b>11 月 18 日</b><span>戈壁短片新增三支</span></li>
+      </ul>
+    </div>
+    <div class="aside-note">
+      <b>说明：</b>片源均以免费永久开放为原则，标注画质与时长，方便按需选择。
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页脚 -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="1" y="1" width="38" height="38" rx="10" fill="#1a1f2b" stroke="#e0a44a" stroke-width="1.5"/>
+            <path d="M8 30 L17 15 L23 24 L28 17 L33 30 Z" fill="#e0a44a" opacity="0.9"/>
+            <circle cx="28.5" cy="11.5" r="3" fill="#f2c078"/>
+            <path d="M6 33 H34" stroke="#4fb3a5" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text">免费永久<em>无人区</em></span>
+        </a>
+        <p>聚合无人区题材电影、经典西部片与荒野冒险剧集的免费片库，按题材、年代与画质组织，打开即看。</p>
+      </div>
+      <div class="footer-col">
+        <h4>题材频道</h4>
+        <ul>
+          <li><a href="#categories">西部片</a></li>
+          <li><a href="#categories">公路冒险</a></li>
+          <li><a href="#categories">生存惊悚</a></li>
+          <li><a href="#categories">荒漠纪实</a></li>
+          <li><a href="#categories">极地影像</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#updates">最新更新</a></li>
+          <li><a href="#deep">深度解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#ranking">热门榜单</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>社区与帮助</h4>
+        <ul>
+          <li><a href="#comments">影迷评论</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#related">延伸推荐</a></li>
+          <li><a href="#overview">领域概览</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费永久无人区 · 本站片源信息为示例条目，画质与时长以实际页面为准。</span>
+      <div class="fb-links">
+        <a href="#overview">关于本站</a>
+        <a href="#faq">使用问答</a>
+        <a href="#updates">更新日志</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 频道高亮（滚动监听）
+  var links = document.querySelectorAll('.channel-list a');
+  var sections = [];
+  links.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el) sections.push({link:a, el:el});
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(l){l.classList.remove('active');});
+          var target = sections.filter(function(s){return s.el === en.target;})[0];
+          if(target) target.link.classList.add('active');
+        }
+      });
+    }, {rootMargin:'-90px 0px -65% 0px', threshold:0});
+    sections.forEach(function(s){io.observe(s.el);});
+  }
+
+  // 本地搜索筛选（卡片 + 更新列表）
+  var input = document.getElementById('siteSearch');
+  var feedback = document.getElementById('searchFeedback');
+  var termEl = document.getElementById('searchTerm');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var updates = document.querySelectorAll('.update-list .update-item');
+  var cats = document.querySelectorAll('.cat-grid .cat-item');
+
+  function norm(t){return (t||'').toLowerCase();}
+
+  input.addEventListener('input', function(){
+    var q = norm(input.value.trim());
+    var visible = 0;
+    cards.forEach(function(c){
+      var hit = !q || norm(c.textContent).indexOf(q) > -1;
+      c.style.display = hit ? '' : 'none';
+      if(hit) visible++;
+    });
+    updates.forEach(function(u){
+      var hit = !q || norm(u.textContent).indexOf(q) > -1;
+      u.style.display = hit ? '' : 'none';
+      if(hit) visible++;
+    });
+    cats.forEach(function(c){
+      var hit = !q || norm(c.textContent).indexOf(q) > -1;
+      c.style.display = hit ? '' : 'none';
+    });
+    if(q && visible === 0){
+      termEl.textContent = input.value.trim();
+      feedback.classList.add('show');
+    } else {
+      feedback.classList.remove('show');
+    }
+  });
+})();
+</script>
+</body>
+              </html>
